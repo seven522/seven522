@@ -1,18 +1,7 @@
-# Kiro522
+## Hi, I'm Kiro.
 
-我喜欢从一个具体的错答案入手研究大模型。做知识库问答时，我会先问两个问题：相关的那段话被检索到了吗？把原文直接交给模型，它能答对吗？这两个小实验，往往比直接换模型更能说明下一步该改哪里。
+I build tools for searching private document collections with local language models. When a model gives a wrong answer, I like to hand it the exact passage it needs and see whether its answer changes.
 
-## 我关注的技术问题
+I'm interested in how CNNs and transformers learn, and how fine-tuning and preference optimization change a model's behavior.
 
-| 方向 | 一个值得做的对照实验 |
-| --- | --- |
-| 机器学习与深度学习 | 按数据来源切分训练集和测试集，用简单的线性模型建立基线，再看深度模型在哪些样本上真正减少了错误。 |
-| CNN 与视觉 Transformer | 用同一批图像比较卷积网络和 ViT。分别减少训练样本、移动图像中的主体，观察局部结构和位置信息怎样影响识别。 |
-| 大模型微调 | 做指令微调（SFT）时，固定底座和训练预算，分别改变 LoRA 的秩和训练样本的构成，观察任务收益、显存占用和通用能力回退。 |
-| 后训练与偏好优化 | 从同一个 SFT 检查点出发，比较 DPO 前后的回答。盲评时控制答案长度，把偏好胜率和事实错误率分开统计。 |
-
-## 公开项目
-
-**GraphRAG 企业知识库** · 用 Ollama 在本地运行对话和嵌入模型，配合 GraphRAG 与 LanceDB 做检索，提供 FastAPI 后端和 React 界面。[查看源码](https://github.com/seven522/grophRAG)
-
-**卡嗒** · 我的独立游戏试玩台。挑一张卡带，按下 START，就能在浏览器里玩《怪兽仙境》或《铁拳破阵》。[打开试玩台](https://seven522.github.io/personal-game-site/)
+[Explore my GraphRAG project](https://github.com/seven522/grophRAG) · [Play my indie games](https://seven522.github.io/personal-game-site/)
